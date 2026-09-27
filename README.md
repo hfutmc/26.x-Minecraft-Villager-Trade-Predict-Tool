@@ -75,4 +75,6 @@ versions/
 
 ## License
 
-[MIT](LICENSE)
+[GPL-3.0](LICENSE) — GNU General Public License v3.0
+
+Copyright (C) 2026 HFUTMC
